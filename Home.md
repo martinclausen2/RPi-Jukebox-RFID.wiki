@@ -4,7 +4,7 @@
 ![Complete Box](img/martinclausen2Box.jpg)
 
 ## Audio Output Chain
-This chain is sufficient to fill a decent living room with good quality sound.
+This chain is sufficient to fill a decent living room with good quality sound. It is in mono because the device should be self contained, so I could not generate a relevant distance between speakers.
 
 ### ES9023 24 Bit DAC 
 [Mod Instructions](https://github.com/MiczFlor/RPi-Jukebox-RFID/wiki/External-Non-USB-Audio-DAC-ES9023)
