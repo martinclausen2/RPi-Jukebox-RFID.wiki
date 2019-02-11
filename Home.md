@@ -23,6 +23,6 @@ This chain is sufficient to fill a decent living room with good quality sound. I
 ## Chassis
 ![Chassis](img/martinclausen2chassis.jpg)
 
-## Light weight construction
-to come
+## Light Weight Construction
+![Wooden Parts](img/martinclausen2woodenParts.jpg)
 
