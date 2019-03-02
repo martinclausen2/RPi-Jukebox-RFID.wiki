@@ -24,5 +24,19 @@ This chain is sufficient to fill a decent living room with good quality sound. I
 ![Chassis](img/martinclausen2chassis.jpg)
 
 ## Light Weight Construction
-![Wooden Parts](img/martinclausen2woodenParts.jpg)
+### Slats
+15mm x 5mm
+* 2x 192mm
+* 2x 182mm
+20mm x 20 mm
+* 4x 192mm
+* 4x 152mm
+* 4x 139mm
+### Plates
+all 4mm thick
+* 2x 200mm x 200mm
+* 2x 192mm x 200mm
+* 2x 192mm x 192mm
+* 1x 181mm x 181mm
 
+![Wooden Parts](img/martinclausen2woodenParts.jpg)
