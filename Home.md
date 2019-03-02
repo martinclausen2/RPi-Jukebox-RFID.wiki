@@ -25,13 +25,16 @@ This chain is sufficient to fill a decent living room with good quality sound. I
 
 ## Light Weight Construction
 ### Slats
+
 15mm x 5mm
 * 2x 192mm
 * 2x 182mm
+
 20mm x 20 mm
 * 4x 192mm
 * 4x 152mm
 * 4x 139mm
+
 ### Plates
 all 4mm thick
 * 2x 200mm x 200mm
